@@ -4,7 +4,7 @@ This page will document the functions in MicroBurst that rely on the [Azure REST
 ### Description:
 This script attempts to replicate the functionality of Get-AzDomainInfo. The main purpose is to provide situational awareness about the access that a compromised Managed Identity has. 
 ### Usage:
-Get-AzDomainInfo -managementToken $token -Verbose
+Get-AzDomainInfoREST -managementToken $token -Verbose
 ### Parameters:
 * Verbose - Including this parameter will output a high-level overview of enumerated resources to the console, plus a list of any roles the Managed Identity has.
 * managementToken - A Managed Identity token scoped to "https://management.azure.com/"
